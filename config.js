@@ -1,0 +1,1 @@
+window.FTM_API='https://ftm-results.worldopenfencing.workers.dev';
